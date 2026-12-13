@@ -1,0 +1,16 @@
+[
+  {
+    "id": "A-1001",
+    "items": [
+      {"sku": "TEA-01", "unit_price": 480, "quantity": 2},
+      {"sku": "MUG-07", "unit_price": 1200}
+    ],
+    "note": "gift wrap"
+  },
+  {
+    "id": "A-1002",
+    "items": [
+      {"sku": "PEN-02", "unit_price": 115, "quantity": 3}
+    ]
+  }
+]

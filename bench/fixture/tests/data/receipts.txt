@@ -1,0 +1,13 @@
+Order A-1001
+  2 x TEA-01 @ 480 = 960
+  1 x MUG-07 @ 1200 = 1200
+Subtotal: 2160
+Tax (10%): 216
+Total: 2376
+Note: gift wrap
+
+Order A-1002
+  3 x PEN-02 @ 115 = 345
+Subtotal: 345
+Tax (10%): 34
+Total: 379

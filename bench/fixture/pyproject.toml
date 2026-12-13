@@ -1,0 +1,17 @@
+[project]
+name = "tinycart"
+version = "0.4.0"
+description = "Small order-pricing library"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: end-to-end tests that run the command line (slow)"]
+addopts = "-m 'not integration'"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
