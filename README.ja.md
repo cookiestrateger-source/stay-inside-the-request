@@ -99,6 +99,7 @@ python bench/run.py prepare --arm with --rule path/to/your/CLAUDE.md
 
 - 空欄を埋めて使う `CLAUDE.md` / `AGENTS.md` の無料テンプレート: https://github.com/cookiestrateger-source/claude-md-template
 - テンプレート一式（英語版と日本語版、12ドル）: https://bachiko4.gumroad.com/l/eodnuv
+- AI Coding Guardrails & Automation Pack（Claude Code 用のフック、スキル、サブエージェントのセット。私が作って販売しています、19ドル）: https://bachiko4.gumroad.com/l/ai-coding-guardrails
 
 ## ライセンス
 
