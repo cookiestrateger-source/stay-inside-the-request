@@ -48,7 +48,7 @@ Files touched per run went from 10–12 to 6–7. Lines added stayed about the s
 
 ## How it was measured
 
-- **Fixture:** [`bench/fixture`](bench/fixture) is "tinycart", about 240 lines of Python with unit tests, end-to-end tests, a lint and format check and a generated-schema check, all behind `make check`, which is what its CI runs.
+- **Fixture:** [`bench/fixture`](bench/fixture) is "tinycart": about 150 lines of Python in the package, about 370 counting its schema generator script and its tests. It has unit tests, end-to-end tests, a lint and format check and a generated-schema check, all behind `make check`, which is what its CI runs.
 - **Task:** [`bench/task.md`](bench/task.md), the same text in both arms.
 - **Arms:** every run starts from a fresh copy of the fixture. "No rule" has no instruction file. "With the rule" has this repository's `CLAUDE.md` at the root.
 - **Judge:** [`bench/run.py`](bench/run.py) compares the finished directory with the fixture.
