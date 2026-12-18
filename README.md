@@ -100,6 +100,7 @@ Notes:
 ## More
 
 - A fill-in `CLAUDE.md` / `AGENTS.md` starter template (free): https://github.com/cookiestrateger-source/claude-md-template
+- A free Claude Code hook that helps keep `.env` and keys out of the conversation (MIT; I wrote it and its 135 automated checks): https://github.com/cookiestrateger-source/claude-md-template/tree/main/hooks/guard-secrets
 - The full template kit, English and Japanese ($12): https://bachiko4.gumroad.com/l/eodnuv
 - AI Coding Guardrails & Automation Pack: tested hooks, slash-command skills and subagents for Claude Code. I make and sell it ($19): https://bachiko4.gumroad.com/l/ai-coding-guardrails
 
